@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaxson | Complete Footballer</title>
+
+<style>
+body {
+  margin: 0;
+  background: #080e14;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #14221c;
+  padding: 25px;
+  text-align: center;
+  color: #b5f36a;
+}
+
+section {
+  padding: 35px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+h1, h2 {
+  color: #b5f36a;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #14251d;
+}
+
+.card {
+  background: #17232d;
+  padding: 20px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+
+button {
+  background: #b5f36a;
+  padding: 13px;
+  border: 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+a { color: #b5f36a; }
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #14221c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  THE COMPLETE FOOTBALLER
+</header>
+
+<div class="hero">
+  <h1>JAXSON'S DEVELOPMENT PROGRAM</h1>
+  <p>Four weeks. One goal. Become a better footballer.</p>
+  <a href="#program">START TRAINING</a>
+</div>
+
+<section>
+  <h2>PLAYER PROFILE</h2>
+  <div class="card">
+    <p><b>Age:</b> 14</p>
+    <p><b>Position:</b> Attacking Midfielder</p>
+    <p><b>Strengths:</b> Ball control, vision and passing</p>
+    <p><b>Focus:</b> Shooting, confidence and attacking defenders</p>
+  </div>
+</section>
+
+<section>
+  <h2>YOUR FOUR DEVELOPMENT GOALS</h2>
+
+  <div class="card">
+    <h3>01. FINISHING</h3>
+    Improve shooting accuracy and composure.
+  </div>
+
+  <div class="card">
+    <h3>02. ATTACKING CONFIDENCE</h3>
+    Become more confident taking on defenders.
+  </div>
+
+  <div class="card">
+    <h3>03. DRIBBLING</h3>
+    Improve close control and changes of direction.
+  </div>
+
+  <div class="card">
+    <h3>04. OFF THE BALL</h3>
+    Improve scanning, positioning and movement.
+  </div>
+</section>
+
+<section id="program">
+  <h2>YOUR WEEKLY PROGRAM</h2>
+
+  <div class="card">
+    <h3>MONDAY</h3>
+    Ball mastery and first touch.
+    <p>3 sets of 2 minutes of close control.</p>
+  </div>
+
+  <div class="card">
+    <h3>TUESDAY</h3>
+    Shooting and finishing.
+    <p>3 sets of 5 controlled shots.</p>
+  </div>
+
+  <div class="card">
+    <h3>WEDNESDAY</h3>
+    Recovery and match analysis.
+    <p>Watch an attacking midfielder and study movement.</p>
+  </div>
+
+  <div class="card">
+    <h3>THURSDAY</h3>
+    Dribbling and 1v1 skills.
+    <p>3 sets of 5 changes of direction.</p>
+  </div>
+
+  <div class="card">
+    <h3>FRIDAY</h3>
+    Passing and attacking movement.
+    <p>3 sets of 2 minutes of wall passing.</p>
+  </div>
+
+  <div class="card">
+    <h3>SATURDAY</h3>
+    Match situations and finishing.
+    <p>Practice attacking decisions.</p>
+  </div>
+
+  <div class="card">
+    <h3>SUNDAY</h3>
+    Full recovery.
+  </div>
+</section>
+
+<section>
+  <h2>WEEKLY PROGRESS</h2>
+  <p>Mark your development goals as you complete them.</p>
+
+  <label><input type="checkbox"> Improve finishing</label>
+  <label><input type="checkbox"> Improve dribbling</label>
+  <label><input type="checkbox"> Improve confidence</label>
+  <label><input type="checkbox"> Improve off-the-ball movement</label>
+</section>
+
+<section>
+  <h2>PLAYER FEEDBACK</h2>
+
+  <form action="https://formspree.io/f/xbgonyqz" method="POST">
+
+    <input name="week" placeholder="Which week are you on?" required>
+
+    <textarea name="improvements" placeholder="What have you improved?"></textarea>
+
+    <textarea name="struggles" placeholder="What are you struggling with?"></textarea>
+
+    <textarea name="goals" placeholder="What do you want to improve next?"></textarea>
+
+    <button type="submit">SEND FEEDBACK</button>
+
+  </form>
+</section>
+
+<footer>
+  THE COMPLETE FOOTBALLER
+  <p>Talent is the beginning. Development is the difference.</p>
+</footer>
+
+</body>
+</html>
