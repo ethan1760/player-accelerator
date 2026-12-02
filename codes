@@ -1,198 +1,157 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jaxson | Complete Footballer</title>
 
 <style>
-body {
-  margin: 0;
-  background: #080e14;
-  color: white;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-}
-
-header {
-  background: #14221c;
-  padding: 25px;
-  text-align: center;
-  color: #b5f36a;
-}
-
-section {
-  padding: 35px 20px;
-  max-width: 850px;
+.training-section {
+  padding: 45px 20px;
+  max-width: 900px;
   margin: auto;
 }
 
-h1, h2 {
-  color: #b5f36a;
-}
-
-.hero {
-  text-align: center;
-  padding: 65px 20px;
-  background: #14251d;
-}
-
-.card {
+.training-card {
   background: #17232d;
-  padding: 20px;
-  margin: 12px 0;
+  border-left: 4px solid #b5f36a;
+  padding: 22px;
+  margin: 18px 0;
   border-radius: 8px;
 }
 
-button {
-  background: #b5f36a;
-  padding: 13px;
-  border: 0;
-  cursor: pointer;
+.training-card h3 {
+  color: #b5f36a;
+}
+
+.training-card p {
+  color: #d0d8df;
+}
+
+.training-card li {
+  margin: 8px 0;
+}
+
+.training-label {
+  color: #b5f36a;
+  font-size: 12px;
+  letter-spacing: 2px;
   font-weight: bold;
 }
 
-a { color: #b5f36a; }
+.training-section button {
+  border-radius: 5px;
+  margin-top: 10px;
+}
 
-input, textarea, select {
-  display: block;
-  width: 100%;
+.training-section input,
+.training-section textarea {
+  background: #101922;
+  color: white;
+  border: 1px solid #40505c;
   padding: 12px;
-  margin: 10px 0;
+  width: 100%;
   box-sizing: border-box;
+  margin: 8px 0;
 }
 
-footer {
-  text-align: center;
-  padding: 30px;
-  background: #14221c;
-}
 </style>
-</head>
 
-<body>
+<section class="training-section">
 
-<header>
-  THE COMPLETE FOOTBALLER
-</header>
+<div class="training-label">ELITE PLAYER DEVELOPMENT</div>
+<h2>THE ATTACKING MIDFIELDER PROGRAM</h2>
 
-<div class="hero">
-  <h1>JAXSON'S DEVELOPMENT PROGRAM</h1>
-  <p>Four weeks. One goal. Become a better footballer.</p>
-  <a href="#program">START TRAINING</a>
+<p>
+Your job as an attacking midfielder is to create chances,
+score goals, beat defenders and make intelligent decisions.
+</p>
+
+<div class="training-card">
+<h3>WEEK 1 — TECHNICAL FOUNDATION</h3>
+<p>Objective: Improve control and shooting technique.</p>
+<ul>
+<li>Ball mastery: 3 sets of 60 seconds.</li>
+<li>Wall passing: 3 sets of 20 passes.</li>
+<li>First touch practice: 3 sets of 10.</li>
+<li>Controlled shooting: 3 sets of 5.</li>
+<li>Weak-foot passing: 2 sets of 15.</li>
+</ul>
 </div>
 
-<section>
-  <h2>PLAYER PROFILE</h2>
-  <div class="card">
-    <p><b>Age:</b> 14</p>
-    <p><b>Position:</b> Attacking Midfielder</p>
-    <p><b>Strengths:</b> Ball control, vision and passing</p>
-    <p><b>Focus:</b> Shooting, confidence and attacking defenders</p>
-  </div>
+<div class="training-card">
+<h3>WEEK 2 — ATTACKING CONFIDENCE</h3>
+<p>Objective: Become more comfortable attacking defenders.</p>
+<ul>
+<li>Close-control dribbling: 3 sets of 60 seconds.</li>
+<li>Stepovers: 3 sets of 10.</li>
+<li>Body feints: 3 sets of 10.</li>
+<li>Acceleration with the ball: 4 repetitions.</li>
+<li>Dribble and finish: 3 sets of 4.</li>
+</ul>
+</div>
+
+<div class="training-card">
+<h3>WEEK 3 — GAME INTELLIGENCE</h3>
+<p>Objective: Think faster and recognize opportunities.</p>
+<ul>
+<li>Shoulder checks before receiving: 3 sets of 10.</li>
+<li>Receive and turn: 3 sets of 8.</li>
+<li>One-touch passing: 3 sets of 15.</li>
+<li>Forward passing: 3 sets of 10.</li>
+<li>Watch and analyze 10 minutes of match footage.</li>
+</ul>
+</div>
+
+<div class="training-card">
+<h3>WEEK 4 — COMPLETE ATTACKER</h3>
+<p>Objective: Combine everything you have developed.</p>
+<ul>
+<li>Ball mastery combinations: 3 sets of 60 seconds.</li>
+<li>Dribble past obstacles: 4 repetitions.</li>
+<li>Receive, turn and shoot: 3 sets of 5.</li>
+<li>Weak-foot finishing: 2 sets of 5.</li>
+<li>Attacking decision-making: 10 minutes.</li>
+</ul>
+</div>
+
+<div class="training-card">
+<h3>THE OFF-THE-BALL CHALLENGE</h3>
+<p>Great players are constantly moving and thinking.</p>
+<ul>
+<li>Scan your surroundings before receiving.</li>
+<li>Find space between defenders.</li>
+<li>Make forward runs when opportunities appear.</li>
+<li>Move after passing instead of standing still.</li>
+<li>Recognize when to support and when to attack.</li>
+</ul>
+</div>
+
+<div class="training-card">
+<h3>PLAYER SELF-ASSESSMENT</h3>
+<p>Rate your development from 1 to 10.</p>
+
+<form action="https://formspree.io/f/xbgonyqz"
+method="POST">
+
+<input type="hidden" name="_subject"
+value="Player Development Assessment">
+
+<label>Finishing</label>
+<input type="number" name="finishing" min="1" max="10">
+
+<label>Dribbling</label>
+<input type="number" name="dribbling" min="1" max="10">
+
+<label>Confidence</label>
+<input type="number" name="confidence" min="1" max="10">
+
+<label>Passing</label>
+<input type="number" name="passing" min="1" max="10">
+
+<label>Off-the-ball movement</label>
+<input type="number" name="movement" min="1" max="10">
+
+<label>What do you want to improve next?</label>
+<textarea name="next_goal"></textarea>
+
+<button type="submit">SUBMIT MY ASSESSMENT</button>
+
+</form>
+</div>
+
 </section>
-
-<section>
-  <h2>YOUR FOUR DEVELOPMENT GOALS</h2>
-
-  <div class="card">
-    <h3>01. FINISHING</h3>
-    Improve shooting accuracy and composure.
-  </div>
-
-  <div class="card">
-    <h3>02. ATTACKING CONFIDENCE</h3>
-    Become more confident taking on defenders.
-  </div>
-
-  <div class="card">
-    <h3>03. DRIBBLING</h3>
-    Improve close control and changes of direction.
-  </div>
-
-  <div class="card">
-    <h3>04. OFF THE BALL</h3>
-    Improve scanning, positioning and movement.
-  </div>
-</section>
-
-<section id="program">
-  <h2>YOUR WEEKLY PROGRAM</h2>
-
-  <div class="card">
-    <h3>MONDAY</h3>
-    Ball mastery and first touch.
-    <p>3 sets of 2 minutes of close control.</p>
-  </div>
-
-  <div class="card">
-    <h3>TUESDAY</h3>
-    Shooting and finishing.
-    <p>3 sets of 5 controlled shots.</p>
-  </div>
-
-  <div class="card">
-    <h3>WEDNESDAY</h3>
-    Recovery and match analysis.
-    <p>Watch an attacking midfielder and study movement.</p>
-  </div>
-
-  <div class="card">
-    <h3>THURSDAY</h3>
-    Dribbling and 1v1 skills.
-    <p>3 sets of 5 changes of direction.</p>
-  </div>
-
-  <div class="card">
-    <h3>FRIDAY</h3>
-    Passing and attacking movement.
-    <p>3 sets of 2 minutes of wall passing.</p>
-  </div>
-
-  <div class="card">
-    <h3>SATURDAY</h3>
-    Match situations and finishing.
-    <p>Practice attacking decisions.</p>
-  </div>
-
-  <div class="card">
-    <h3>SUNDAY</h3>
-    Full recovery.
-  </div>
-</section>
-
-<section>
-  <h2>WEEKLY PROGRESS</h2>
-  <p>Mark your development goals as you complete them.</p>
-
-  <label><input type="checkbox"> Improve finishing</label>
-  <label><input type="checkbox"> Improve dribbling</label>
-  <label><input type="checkbox"> Improve confidence</label>
-  <label><input type="checkbox"> Improve off-the-ball movement</label>
-</section>
-
-<section>
-  <h2>PLAYER FEEDBACK</h2>
-
-  <form action="https://formspree.io/f/xbgonyqz" method="POST">
-
-    <input name="week" placeholder="Which week are you on?" required>
-
-    <textarea name="improvements" placeholder="What have you improved?"></textarea>
-
-    <textarea name="struggles" placeholder="What are you struggling with?"></textarea>
-
-    <textarea name="goals" placeholder="What do you want to improve next?"></textarea>
-
-    <button type="submit">SEND FEEDBACK</button>
-
-  </form>
-</section>
-
-<footer>
-  THE COMPLETE FOOTBALLER
-  <p>Talent is the beginning. Development is the difference.</p>
-</footer>
-
-</body>
-</html>
